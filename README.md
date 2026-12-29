@@ -181,4 +181,4 @@ Served from `http://192.168.4.1` while connected to the management AP.
 
 ## Contact
 
-[COSTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
+[CONTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
