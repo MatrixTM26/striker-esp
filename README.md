@@ -215,4 +215,4 @@ For use only on networks you own or have explicit written authorization to test.
 
 ## Contact
 
-[COSTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
+[CONTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
